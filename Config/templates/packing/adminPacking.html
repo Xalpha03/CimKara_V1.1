@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  <title>Admin Packing</title>
+{% endblock %}
+
+{% block content %}
+  <div class="container mt-4">
+    {% include 'dashboard_head.html' %}
+    <div class="row justify-content-center">
+      <div class="col-lg-11">
+        <!-- 🧾 Tableau de synthèse -->
+        <!-- Tableau des pannes -->
+        {% include 'packing/packing_table.html' %}
+      </div>
+    </div>
+  </div>
+{% endblock %}
